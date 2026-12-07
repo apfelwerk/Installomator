@@ -922,6 +922,7 @@ sqlitebrowser
 sqlpropostgres
 sqlprostudio
 starface10x
+starface11x
 starface72x
 starface73x
 starface81x
